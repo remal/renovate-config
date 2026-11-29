@@ -41,13 +41,15 @@
   "assigneesSampleSize": 1,
   "reviewersFromCodeOwners": true,
   "reviewersSampleSize": 1,
-  "dependencyDashboard": false,
-  "dependencyDashboardAutoclose": true,
-  "dependencyDashboardTitle": "Renovate dependency updates",
-  "dependencyDashboardLabels": [
-    "renovate",
-    "dependencies"
-  ],
+  "dependencyDashboard": {
+    "enabled": false,
+    "autoclose": true,
+    "title": "Renovate dependency updates",
+    "labels": [
+      "renovate",
+      "dependencies"
+    ]
+  },
   "osvVulnerabilityAlerts": false,
   "gitIgnoredAuthors": [
     "mergify[bot]@users.noreply.github.com",
