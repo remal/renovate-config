@@ -187,6 +187,22 @@
     },
     {
       "matchCategories": [
+        "elm"
+      ],
+      "addLabels": [
+        "dependencies-elm"
+      ]
+    },
+    {
+      "matchCategories": [
+        "erlang"
+      ],
+      "addLabels": [
+        "dependencies-erlang"
+      ]
+    },
+    {
+      "matchCategories": [
         "golang"
       ],
       "addLabels": [
